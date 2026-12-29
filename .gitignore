@@ -1,0 +1,25 @@
+# 临时工具与下载物（Godot 编辑器、截图、浏览器配置等）
+_tools/
+searched-images/
+
+# WorkBuddy 项目数据与任务文件
+.workbuddy/
+*.miora
+
+# Godot 缓存与导入数据
+GuandanPixel/.godot/
+*.import
+
+# 可复现的构建产物（源码与生成脚本已入库）
+GuandanPixel_Godot4_project.zip
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.log
+
+# GitHub 授权凭据（绝不入库）
+_tools/gh_token.txt
+_tools/gh_device_code.txt
+_tools/gh_login.log
+_tools/gh_flow.log

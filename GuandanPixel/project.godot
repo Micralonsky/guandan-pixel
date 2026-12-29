@@ -1,0 +1,44 @@
+; Engine configuration file.
+; Godot 4.3 · 掼蛋像素局
+
+config_version=5
+
+[application]
+
+config/name="掼蛋像素局 · Guandan Pixel"
+config/description="像素风掼蛋棋牌：1~4人、3个可配置AI、局域网/互联网对战、男女配音、Balatro风格特效与芯片音效"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.0705882, 0.0705882, 0.168627, 1)
+
+[autoload]
+
+Rules="*res://scripts/autoload/rules.gd"
+AI="*res://scripts/autoload/ai_player.gd"
+GameState="*res://scripts/autoload/game_state.gd"
+Net="*res://scripts/autoload/net.gd"
+Voice="*res://scripts/autoload/voice.gd"
+AudioFX="*res://scripts/autoload/audio_fx.gd"
+PixelFX="*res://scripts/autoload/pixel_fx.gd"
+AvatarUtil="*res://scripts/autoload/avatar_util.gd"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/window_width_override=960
+window/size/window_height_override=540
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/stretch/scale=1.0
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+textures/vram_compression/import_etc2_astc=true
+rendering/2d/snap/snap_2d_transforms_to_pixel=true
+rendering/2d/snap/snap_2d_vertices_to_pixel=true
+environment/defaults/default_clear_color=Color(0.0705882, 0.0705882, 0.168627, 1)
